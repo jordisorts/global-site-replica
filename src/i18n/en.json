@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "projects": "Projects",
+    "distributors": "Distributors",
+    "contact": "Contact"
+  },
+  "topbar": {
+    "phone": "+34 938 521 099",
+    "email": "info@semabprojects.com"
+  },
+  "hero": {
+    "title": "Solutions for parking",
+    "subtitle": "bicycles, scooters and other personal mobility vehicles",
+    "cta": "View products"
+  },
+  "home": {
+    "newProducts": "New Products",
+    "latestProjects": "Latest Projects",
+    "viewAll": "View all"
+  },
+  "products": {
+    "title": "Products",
+    "categories": {
+      "all": "All",
+      "bicycles": "Bicycles",
+      "scooters": "Scooters",
+      "others": "Others"
+    },
+    "viewMore": "View more"
+  },
+  "projects": {
+    "title": "Projects",
+    "viewMore": "View more"
+  },
+  "distributors": {
+    "title": "Distributors",
+    "subtitle": "Find your nearest distributor"
+  },
+  "contact": {
+    "title": "Contact",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send",
+    "success": "Message sent successfully!",
+    "error": "Please fill in all fields."
+  },
+  "footer": {
+    "catalog": "Download catalog",
+    "newsletter": "Subscribe to our newsletter",
+    "newsletterPlaceholder": "Your email address",
+    "subscribe": "Subscribe",
+    "legalNotice": "Legal Notice",
+    "qualityPolicy": "Quality Policy",
+    "aboutUs": "About Us",
+    "address": "Pol. Ind. Pla de les Vinyasses, Nau 6, 08256 Pla de la Bruguera (Barcelona)",
+    "copyright": "© 2024 SEMAB Projects. All rights reserved."
+  },
+  "legal": {
+    "title": "Legal Notice",
+    "content": "SEMAB PROJECTS S.L. with registered office at Pol. Ind. Pla de les Vinyasses, Nau 6, 08256 Pla de la Bruguera (Barcelona), with CIF B-XXXXXXXX, registered in the Commercial Registry of Barcelona. This website and its contents are protected by current intellectual property legislation. Total or partial reproduction of the contents without express authorization is prohibited."
+  },
+  "quality": {
+    "title": "Quality Policy",
+    "content": "SEMAB Projects is committed to quality in all its processes of design, manufacturing and installation of urban furniture for bicycle and scooter parking. We have ISO 9001 certifications and continuously work to improve our products and services, ensuring customer satisfaction."
+  },
+  "about": {
+    "title": "About Us",
+    "content": "SEMAB Projects is a company specialized in the design, manufacturing and installation of solutions for parking bicycles, scooters and other personal mobility vehicles. With over 20 years of experience, we offer innovative and quality products for cities, companies and institutions worldwide."
+  },
+  "breadcrumb": {
+    "home": "Home"
+  }
+}

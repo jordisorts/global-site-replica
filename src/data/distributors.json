@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dist-spain",
+    "name": "SEMAB Ibérica",
+    "country": { "ca": "Espanya", "es": "España", "en": "Spain" },
+    "city": "Barcelona",
+    "phone": "+34 938 521 099",
+    "email": "info@semabprojects.com"
+  },
+  {
+    "id": "dist-france",
+    "name": "SEMAB France",
+    "country": { "ca": "França", "es": "Francia", "en": "France" },
+    "city": "Paris",
+    "phone": "+33 1 23 45 67 89",
+    "email": "france@semabprojects.com"
+  },
+  {
+    "id": "dist-netherlands",
+    "name": "SEMAB Benelux",
+    "country": { "ca": "Països Baixos", "es": "Países Bajos", "en": "Netherlands" },
+    "city": "Amsterdam",
+    "phone": "+31 20 123 4567",
+    "email": "benelux@semabprojects.com"
+  },
+  {
+    "id": "dist-uk",
+    "name": "SEMAB UK",
+    "country": { "ca": "Regne Unit", "es": "Reino Unido", "en": "United Kingdom" },
+    "city": "London",
+    "phone": "+44 20 1234 5678",
+    "email": "uk@semabprojects.com"
+  },
+  {
+    "id": "dist-germany",
+    "name": "SEMAB Deutschland",
+    "country": { "ca": "Alemanya", "es": "Alemania", "en": "Germany" },
+    "city": "Berlin",
+    "phone": "+49 30 1234567",
+    "email": "germany@semabprojects.com"
+  },
+  {
+    "id": "dist-italy",
+    "name": "SEMAB Italia",
+    "country": { "ca": "Itàlia", "es": "Italia", "en": "Italy" },
+    "city": "Milano",
+    "phone": "+39 02 1234567",
+    "email": "italia@semabprojects.com"
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "u-invertida",
+    "category": "bicycles",
+    "slug": "u-invertida",
+    "name": { "ca": "U Invertida", "es": "U Invertida", "en": "Inverted U" },
+    "description": {
+      "ca": "Aparcabicicletes clàssic en forma de U invertida. Robust i funcional, permet aparcar dues bicicletes per mòdul.",
+      "es": "Aparcabicicletas clásico en forma de U invertida. Robusto y funcional, permite aparcar dos bicicletas por módulo.",
+      "en": "Classic inverted U-shaped bicycle rack. Robust and functional, it allows parking two bicycles per module."
+    },
+    "featured": true
+  },
+  {
+    "id": "universal",
+    "category": "bicycles",
+    "slug": "universal",
+    "name": { "ca": "Universal", "es": "Universal", "en": "Universal" },
+    "description": {
+      "ca": "Aparcabicicletes universal adaptat a tot tipus de bicicletes. Disseny modern i resistent.",
+      "es": "Aparcabicicletas universal adaptado a todo tipo de bicicletas. Diseño moderno y resistente.",
+      "en": "Universal bicycle rack adapted to all types of bicycles. Modern and resistant design."
+    },
+    "featured": true
+  },
+  {
+    "id": "theta",
+    "category": "bicycles",
+    "slug": "theta",
+    "name": { "ca": "Theta", "es": "Theta", "en": "Theta" },
+    "description": {
+      "ca": "Aparcabicicletes Theta amb disseny circular innovador. Alta capacitat d'aparcament en poc espai.",
+      "es": "Aparcabicicletas Theta con diseño circular innovador. Alta capacidad de aparcamiento en poco espacio.",
+      "en": "Theta bicycle rack with innovative circular design. High parking capacity in little space."
+    },
+    "featured": true
+  },
+  {
+    "id": "bicibox",
+    "category": "bicycles",
+    "slug": "bicibox",
+    "name": { "ca": "Bicibox", "es": "Bicibox", "en": "Bicibox" },
+    "description": {
+      "ca": "Mòdul tancat individual per a l'aparcament segur de bicicletes. Protecció total contra robatoris i inclemències.",
+      "es": "Módulo cerrado individual para el aparcamiento seguro de bicicletas. Protección total contra robos e inclemencias.",
+      "en": "Individual closed module for secure bicycle parking. Total protection against theft and weather."
+    },
+    "featured": true
+  },
+  {
+    "id": "rack-doble",
+    "category": "bicycles",
+    "slug": "rack-doble",
+    "name": { "ca": "Rack Doble", "es": "Rack Doble", "en": "Double Rack" },
+    "description": {
+      "ca": "Sistema d'aparcament en dos nivells que duplica la capacitat d'aparcament de bicicletes.",
+      "es": "Sistema de aparcamiento en dos niveles que duplica la capacidad de aparcamiento de bicicletas.",
+      "en": "Two-level parking system that doubles bicycle parking capacity."
+    },
+    "featured": false
+  },
+  {
+    "id": "patinet-rack",
+    "category": "scooters",
+    "slug": "patinet-rack",
+    "name": { "ca": "Patinet Rack", "es": "Patinete Rack", "en": "Scooter Rack" },
+    "description": {
+      "ca": "Aparcament específic per a patinets elèctrics. Disseny compacte i segur.",
+      "es": "Aparcamiento específico para patinetes eléctricos. Diseño compacto y seguro.",
+      "en": "Specific parking for electric scooters. Compact and secure design."
+    },
+    "featured": false
+  },
+  {
+    "id": "patinet-box",
+    "category": "scooters",
+    "slug": "patinet-box",
+    "name": { "ca": "Patinet Box", "es": "Patinete Box", "en": "Scooter Box" },
+    "description": {
+      "ca": "Mòdul tancat per a l'aparcament segur de patinets amb punt de càrrega integrat.",
+      "es": "Módulo cerrado para el aparcamiento seguro de patinetes con punto de carga integrado.",
+      "en": "Closed module for secure scooter parking with integrated charging point."
+    },
+    "featured": false
+  },
+  {
+    "id": "mobiliari-urba",
+    "category": "others",
+    "slug": "mobiliari-urba",
+    "name": { "ca": "Mobiliari Urbà", "es": "Mobiliario Urbano", "en": "Urban Furniture" },
+    "description": {
+      "ca": "Complements de mobiliari urbà per a zones d'aparcament de bicicletes i patinets.",
+      "es": "Complementos de mobiliario urbano para zonas de aparcamiento de bicicletas y patinetes.",
+      "en": "Urban furniture accessories for bicycle and scooter parking areas."
+    },
+    "featured": false
+  }
+]
