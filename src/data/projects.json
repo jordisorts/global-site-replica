@@ -1,0 +1,46 @@
+[
+  {
+    "id": "cubic",
+    "slug": "cubic",
+    "name": { "ca": "Cubic - Barcelona", "es": "Cubic - Barcelona", "en": "Cubic - Barcelona" },
+    "description": {
+      "ca": "Instal·lació de 200 places d'aparcament de bicicletes al centre de Barcelona amb el sistema Cubic.",
+      "es": "Instalación de 200 plazas de aparcamiento de bicicletas en el centro de Barcelona con el sistema Cubic.",
+      "en": "Installation of 200 bicycle parking spaces in the center of Barcelona with the Cubic system."
+    },
+    "featured": true
+  },
+  {
+    "id": "estacio-sants",
+    "slug": "estacio-sants",
+    "name": { "ca": "Estació de Sants", "es": "Estación de Sants", "en": "Sants Station" },
+    "description": {
+      "ca": "Projecte d'aparcament segur de bicicletes a l'Estació de Sants amb sistema Bicibox.",
+      "es": "Proyecto de aparcamiento seguro de bicicletas en la Estación de Sants con sistema Bicibox.",
+      "en": "Secure bicycle parking project at Sants Station with Bicibox system."
+    },
+    "featured": true
+  },
+  {
+    "id": "universitat-amsterdam",
+    "slug": "universitat-amsterdam",
+    "name": { "ca": "Universitat d'Amsterdam", "es": "Universidad de Ámsterdam", "en": "University of Amsterdam" },
+    "description": {
+      "ca": "Aparcament massiu de bicicletes per a la Universitat d'Amsterdam amb més de 500 places.",
+      "es": "Aparcamiento masivo de bicicletas para la Universidad de Ámsterdam con más de 500 plazas.",
+      "en": "Massive bicycle parking for the University of Amsterdam with over 500 spaces."
+    },
+    "featured": true
+  },
+  {
+    "id": "ajuntament-madrid",
+    "slug": "ajuntament-madrid",
+    "name": { "ca": "Ajuntament de Madrid", "es": "Ayuntamiento de Madrid", "en": "Madrid City Hall" },
+    "description": {
+      "ca": "Instal·lació de mobiliari urbà i aparcament de bicicletes per a l'Ajuntament de Madrid.",
+      "es": "Instalación de mobiliario urbano y aparcamiento de bicicletas para el Ayuntamiento de Madrid.",
+      "en": "Installation of urban furniture and bicycle parking for Madrid City Hall."
+    },
+    "featured": true
+  }
+]

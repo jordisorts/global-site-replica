@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "projects": "Proyectos",
+    "distributors": "Distribuidores",
+    "contact": "Contacto"
+  },
+  "topbar": {
+    "phone": "+34 938 521 099",
+    "email": "info@semabprojects.com"
+  },
+  "hero": {
+    "title": "Soluciones para el aparcamiento",
+    "subtitle": "de bicicletas, patinetes y otros vehículos de movilidad personal",
+    "cta": "Ver productos"
+  },
+  "home": {
+    "newProducts": "Nuevos Productos",
+    "latestProjects": "Últimos Proyectos",
+    "viewAll": "Ver todos"
+  },
+  "products": {
+    "title": "Productos",
+    "categories": {
+      "all": "Todos",
+      "bicycles": "Bicicletas",
+      "scooters": "Patinetes",
+      "others": "Otros"
+    },
+    "viewMore": "Ver más"
+  },
+  "projects": {
+    "title": "Proyectos",
+    "viewMore": "Ver más"
+  },
+  "distributors": {
+    "title": "Distribuidores",
+    "subtitle": "Encuentra tu distribuidor más cercano"
+  },
+  "contact": {
+    "title": "Contacto",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "success": "¡Mensaje enviado correctamente!",
+    "error": "Por favor, rellene todos los campos."
+  },
+  "footer": {
+    "catalog": "Descarga el catálogo",
+    "newsletter": "Suscríbete al boletín",
+    "newsletterPlaceholder": "Tu correo electrónico",
+    "subscribe": "Suscribirse",
+    "legalNotice": "Aviso Legal",
+    "qualityPolicy": "Política de Calidad",
+    "aboutUs": "Sobre nosotros",
+    "address": "Pol. Ind. Pla de les Vinyasses, Nau 6, 08256 Pla de la Bruguera (Barcelona)",
+    "copyright": "© 2024 SEMAB Projects. Todos los derechos reservados."
+  },
+  "legal": {
+    "title": "Aviso Legal",
+    "content": "SEMAB PROJECTS S.L. con domicilio social en Pol. Ind. Pla de les Vinyasses, Nau 6, 08256 Pla de la Bruguera (Barcelona), con CIF B-XXXXXXXX, inscrita en el Registro Mercantil de Barcelona. Esta página web y sus contenidos están protegidos por la legislación vigente en materia de propiedad intelectual. Queda prohibida la reproducción total o parcial de los contenidos sin autorización expresa."
+  },
+  "quality": {
+    "title": "Política de Calidad",
+    "content": "SEMAB Projects está comprometida con la calidad en todos sus procesos de diseño, fabricación e instalación de mobiliario urbano para el aparcamiento de bicicletas y patinetes. Disponemos de certificaciones ISO 9001 y trabajamos continuamente para mejorar nuestros productos y servicios, garantizando la satisfacción de nuestros clientes."
+  },
+  "about": {
+    "title": "Sobre nosotros",
+    "content": "SEMAB Projects es una empresa especializada en el diseño, fabricación e instalación de soluciones para el aparcamiento de bicicletas, patinetes y otros vehículos de movilidad personal. Con más de 20 años de experiencia, ofrecemos productos innovadores y de calidad para ciudades, empresas e instituciones de todo el mundo."
+  },
+  "breadcrumb": {
+    "home": "Inicio"
+  }
+}
