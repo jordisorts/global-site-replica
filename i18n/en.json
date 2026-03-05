@@ -1,0 +1,47 @@
+{
+  "lang": "en",
+  "menu": {
+    "home": "Home",
+    "products": "Products",
+    "projects": "Projects",
+    "dealers": "Dealers",
+    "contact": "Contact"
+  },
+  "home": {
+    "hero": {
+      "headline": "Smart mobility",
+      "subheadline": "Products and projects for moving cities"
+    }
+  },
+  "filters": {
+    "all": "All",
+    "bikes": "Bikes",
+    "scooters": "Scooters",
+    "other": "Other"
+  },
+  "footer": {
+    "newsletter": "Subscribe to the newsletter",
+    "placeholderEmail": "Your email",
+    "subscribe": "Subscribe",
+    "legalNotice": "Legal Notice",
+    "qualityPolicy": "Quality Policy",
+    "about": "About Us",
+    "copyright": "© {{year}} SEMAB PROJECTS"
+  },
+  "product": {
+    "versions": "Versions",
+    "benefits": "Benefits",
+    "features": "Features",
+    "downloadDatasheet": "Download data sheet",
+    "generic": {
+      "adv1": "Energy efficiency",
+      "adv2": "Low maintenance",
+      "feat1": "Aluminum frame",
+      "feat2": "Modular components"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "body": "SEMAB PROJECTS designs sustainable mobility solutions."
+  }
+}

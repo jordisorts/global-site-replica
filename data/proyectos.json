@@ -1,0 +1,86 @@
+[
+  {
+    "id": "girona-ave",
+    "slug": "girona-ave",
+    "name": {
+      "es": "HUB de Bicicletas en Girona",
+      "en": "Girona Bike HUB",
+      "ca": "HUB de Bicicletes a Girona"
+    },
+    "cover": "./assets/img/proyectos/girona-03.jpg",
+    "gallery": [
+      "./assets/img/proyectos/girona-01.jpg",
+      "./assets/img/proyectos/girona-02.jpg",
+      "./assets/img/proyectos/girona-03.jpg",
+      "./assets/img/proyectos/girona-04.jpg",
+      "./assets/img/proyectos/girona-05.jpg",
+      "./assets/img/proyectos/girona-06.jpg",
+      "./assets/img/proyectos/girona-07.jpg",
+      "./assets/img/proyectos/girona-08.jpg",
+      "./assets/img/proyectos/girona-09.jpg",
+      "./assets/img/proyectos/girona-10.jpg",
+      "./assets/img/proyectos/girona-11.jpg",
+      "./assets/img/proyectos/girona-12.jpg",
+      "./assets/img/proyectos/girona-13.jpg"
+    ],
+    "desc": {
+      "es": "En el Parc Central de Girona, al lado de la estación del TAV, la estación de autobuses y cerca de la estación de tren de Renfe se ha instalado un aparcamiento con capacidad para 70 bicicletas. Se ha fabricado con una estructura metálica a base de perfiles laminados de colores y está pensado para ser flexible y pueda ampliarse o reducirse, o trasladarse a otra ubicación si hace falta en el futuro.<br><br>Dentro del aparcamiento hay sitio para 60 bicicletas y una zona con capacidad para 10 bicicletas de anchura o medida especial. Cuenta con 12 consignas, un punto de auto reparación y funciona a través de una aplicación móvil con registro previo",
+      "en": "In Girona's Parc Central, next to the high-speed rail station, the bus station, and near the Renfe train station, a bicycle parking facility with a capacity for 70 bicycles has been installed. It is constructed with a metal structure made of colored rolled profiles and is designed to be flexible, allowing it to be expanded, reduced, or relocated if needed in the future. Inside the parking area, there is space for 60 bicycles and an area for 10 bicycles of a special width or size. It features 12 lockers, a self-service repair station, and operates via a mobile application with prior registration.",
+      "ca": "Al Parc Central de Girona, a tocar de l'estació del TAV, l'estació d'autobusos ia prop de l'estació de tren de Renfe s'hi ha instal·lat un aparcament amb capacitat per a 70 bicicletes. S'ha fabricat amb una estructura metàl·lica a base de perfils laminats de colors i està pensat per ser flexible i es pugui ampliar o reduir, o traslladar-se a una altra ubicació si cal en el futur.<br><br>Dins de l'aparcament hi ha lloc per a 60 bicicletes i una zona amb capacitat per a 10 bicicletes d'amplada o mida especial. Compte amb 12 consignes, un punt d'auto reparació i funciona a través d'una aplicació mòbil amb registre previ"
+    }
+  },
+  {
+    "id": "prg-girona-track",
+    "slug": "girona-track",
+    "name": {
+      "es": "Vía ciclista Girona",
+      "en": "Girona Cycling Track",
+      "ca": "Via ciclista Girona"
+    },
+    "cover": "./assets/img/proyectos/girona.png",
+    "gallery": [
+      "./assets/img/proyectos/girona.png"
+    ],
+    "desc": {
+      "es": "Corredor de movilidad…",
+      "en": "Mobility corridor…",
+      "ca": "Corredor de mobilitat…"
+    }
+  },
+  {
+    "id": "prg-osona-network",
+    "slug": "osona-network",
+    "name": {
+      "es": "Red ciclista Osona",
+      "en": "Osona Cycling Network",
+      "ca": "Xarxa ciclista Osona"
+    },
+    "cover": "./assets/img/proyectos/osona.png",
+    "gallery": [
+      "./assets/img/proyectos/osona.png"
+    ],
+    "desc": {
+      "es": "Conexión comarcal…",
+      "en": "County connection…",
+      "ca": "Connexió comarcal…"
+    }
+  },
+  {
+    "id": "prg-barna-smart",
+    "slug": "barcelona-smart-parking",
+    "name": {
+      "es": "Aparcamiento inteligente BCN",
+      "en": "BCN Smart Parking",
+      "ca": "Aparcament intel·ligent BCN"
+    },
+    "cover": "./assets/img/proyectos/barcelona.png",
+    "gallery": [
+      "./assets/img/proyectos/barcelona.png"
+    ],
+    "desc": {
+      "es": "Sistema inteligente de parking…",
+      "en": "Smart parking system…",
+      "ca": "Sistema intel·ligent de pàrquing…"
+    }
+  }
+]

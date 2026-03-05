@@ -1,0 +1,7 @@
+/* dark mode optional */
+@media (prefers-color-scheme: dark){
+  :root{--bg:#0b0f14;--fg:#f2f5f7;--border:#1f2937}
+  .card{background:#0e141b}
+  .filters button{background:#0e141b;color:#cbd5e1}
+  .pager a{background:#0e141b;color:#cbd5e1}
+}

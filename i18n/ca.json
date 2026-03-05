@@ -1,0 +1,47 @@
+{
+  "lang": "ca",
+  "menu": {
+    "home": "Inici",
+    "products": "Productes",
+    "projects": "Projectes",
+    "dealers": "Distribuïdors",
+    "contact": "Contacte"
+  },
+  "home": {
+    "hero": {
+      "headline": "Solucions per a l'estacionament",
+      "subheadline": "Desenvolupem solucions per a millorar l'estacionament de les bicicletes."
+    }
+  },
+  "filters": {
+    "all": "Tots",
+    "bikes": "Bicicletes",
+    "scooters": "Patinets",
+    "other": "Altres"
+  },
+  "footer": {
+    "newsletter": "Subscriu-te al butlletí",
+    "placeholderEmail": "El teu email",
+    "subscribe": "Subscriure'm",
+    "legalNotice": "Avís Legal",
+    "qualityPolicy": "Política de Qualitat",
+    "about": "Sobre Nosaltres",
+    "copyright": "© {{year}} SEMAB PROJECTS"
+  },
+  "product": {
+    "versions": "Versions",
+    "benefits": "Avantatges",
+    "features": "Característiques",
+    "downloadDatasheet": "Descarregar fitxa tècnica",
+    "generic": {
+      "adv1": "Eficiència energètica",
+      "adv2": "Baix manteniment",
+      "feat1": "Xassís d'alumini",
+      "feat2": "Components modulars"
+    }
+  },
+  "about": {
+    "title": "Sobre Nosaltres",
+    "body": "SEMAB PROJECTS dissenya solucions de mobilitat sostenible."
+  }
+}

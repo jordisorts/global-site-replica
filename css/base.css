@@ -1,0 +1,624 @@
+:root{
+  --primary:#006F3D; --primary-dark:#005A32; --primary-light:#2BA86A; --primary-hover:#008C4E; --primary-soft:#E6F4ED;
+  --accent:#00c2a8;
+  --bg:#ffffff;--fg:#111111;--muted:#6b7280;--border:#e5e7eb;
+  --radius:12px;--shadow:0 2px 16px rgba(0,0,0,.08);
+  --container: 1100px;
+  font-synthesis-weight:none;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--fg);font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:var(--container);margin-inline:auto;padding:0 1rem}
+.sep{opacity:.5;margin:0 .5rem}
+.visually-hidden{position:absolute !important; height:1px; width:1px; overflow:hidden; clip:rect(1px,1px,1px,1px); white-space:nowrap;}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.topbar{background:var(--primary);color:white;font-size:.9rem;font-weight: bold;}
+.topbar a {color:white;}
+.topbar-inner{display:flex;gap:.5rem;align-items:center;justify-content:space-between;padding:.5rem 0}
+.lang-switch{display:flex;gap:.25rem}
+.lang-switch button{background:transparent;border:1px solid var(--primary-dark);color:#e5e7eb;padding:.25rem .5rem;border-radius:8px}
+.header{display:flex;align-items:center;justify-content:space-between;padding:1rem 0}
+.header .logo{display:flex;align-items:center;gap:.5rem}
+nav a{margin-left:1rem}
+.hero{opacity:1;transition:opacity .6s ease;position:relative;min-height:48vh;background-size:cover;background-position:center;}
+.hero::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35);backdrop-filter:blur(3px)}
+.hero .hero-inner{position:relative;z-index:1;color:#fff;padding:6rem 1rem;max-width:960px;margin:auto; text-align: center; font-size:1.75rem;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.card a{display:block;color:inherit}
+.card h3{margin:.5rem 1rem}
+.card .tag{color:#fff;background:var(--primary);display:inline-block;margin:0 1rem 1rem;border-radius:999px;padding:.2rem .6rem;font-size:.8rem}
+.filters{display:flex;gap:.5rem;margin:1rem 0}
+.filters button{border:1px solid var(--border);background:#fff;padding:.5rem .75rem;border-radius:999px}
+.filters .active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.pager{display:flex;justify-content:center;gap:.25rem;margin:1.5rem 0}
+.pager a{border:1px solid var(--border);padding:.4rem .7rem;border-radius:8px;background:#fff}
+.band{background:#f8fafc;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.band .ref{color:var(--muted)}
+.newsletter{background:var(--muted);color:#e5e7eb;padding:2rem 1rem}
+.newsletter form{display:flex;gap:.5rem;justify-content:center}
+.newsletter input{padding:.6rem .8rem;border-radius:8px;border:1px solid #2b3248;background:#0f1830;color:#fff}
+.newsletter button{padding:.6rem 1rem;border-radius:8px;border:0;background:var(--accent);color:#041018}
+.footer-links{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}
+.footer-links address{font-style:normal;color:var(--muted)}
+.footer-links ul{display:flex;gap:1rem;list-style:none;padding:0;margin:0}
+.footer-links a{color:inherit}
+.copyright{border-top:1px solid var(--border);text-align:center;color:var(--muted);padding:1rem}
+.map-wrap{margin:0;}
+.hero-media img{width:100%;height:auto;display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.5rem;margin:1rem 0}
+form label{display:block;margin:.5rem 0}
+input,textarea,select{width:100%;padding:.6rem .8rem;border:1px solid var(--border);border-radius:8px}
+button.primary{background:var(--primary);color:#fff;border:0;border-radius:8px;padding:.6rem 1rem}
+
+.product-band {
+  width: 100%;
+  background: var(--primary-dark);
+  color: white;
+  padding: 2rem 0;
+  border-bottom: 4px solid var(--primary);
+}
+.product-band h1 { margin: 0; font-size: 2rem; }
+.product-band .ref { margin-top: .25rem; opacity: .9; }
+
+
+.newsletter input { border:none; background: var(--primary-soft); color: var(--primary-dark); }
+.newsletter button { background: var(--primary-dark); color:white; }
+.newsletter button:hover { background: var(--primary-hover); }
+
+/* ------------------------------------------------------ */
+/* IMAGEN DESTACADA FULL-WIDTH, 600px, COVER + BOTTOM ALIGN */
+/* ------------------------------------------------------ */
+
+.hero-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;           /* la imatge omple tot l'espai sense deformar */
+    object-position: center;     /* alineació per sota (manté la part inferior) */
+    display: block;
+}
+
+/* -------------------------------------------------------------- */
+/* PRODUCT-BAND FULL-WIDTH + DEGRADAT VERD DIAGONAL               */
+/* -------------------------------------------------------------- */
+
+.product-band {
+    width: 100vw;                         /* ocupa tot l’ample real */
+    margin-left: 50%;                     
+    transform: translateX(-50%);          /* centra la franja */
+    padding: 2.5rem 0;                    
+    color: white;
+    overflow: hidden;
+
+    /* Degradat diagonal amb verd corporatiu */
+    background: linear-gradient(
+        135deg, 
+        var(--primary-dark) 0%, 
+        var(--primary) 50%, 
+        var(--primary-light) 100%
+    );
+}
+
+.product-band h1 {
+    margin: 0;
+    font-size: 2.2rem;
+}
+
+.product-band .ref {
+    margin-top: .4rem;
+    opacity: 0.9;
+    font-size: 1.1rem;
+}
+
+/* ------------------------------------------------------ */
+/* GALERIA DE PRODUCTE - MINIATURES AMB MIDA UNIFORME     */
+/* ------------------------------------------------------ */
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.gallery figure {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;              /* MATEIXA PROPORCIÓ PER TOTES */
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: #fff;
+  box-shadow: var(--shadow);
+  cursor: zoom-in;
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;                 /* OMPLIR DE MANERA ELEGANT */
+  object-position: center;
+  display: block;
+  transition: transform .35s ease, filter .35s ease;
+}
+
+.gallery figure:hover img {
+  transform: scale(1.05);
+  filter: saturate(1.05);
+}
+
+/* -------------------------------------------------------- */
+/* LIGHTBOX (pantalla completa)                              */
+/* -------------------------------------------------------- */
+.lb-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.82);
+  backdrop-filter: blur(2px);
+  display: none;               /* es mostra via JS */
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+.lb-overlay.is-active { display: flex; }
+
+.lb-stage {
+  position: relative;
+  max-width: min(92vw, 1400px);
+  max-height: 86vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lb-img {
+  max-width: 100%;
+  max-height: 86vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0,0,0,.45);
+  background: #000;
+}
+
+.lb-caption {
+  position: absolute;
+  left: 0; right: 0; bottom: -2.75rem;
+  text-align: center;
+  color: #e5e7eb;
+  font-size: .95rem;
+  opacity: .9;
+}
+
+/* Botons */
+.lb-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255,255,255,.12);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,.25);
+  width: 42px; height: 42px; border-radius: 999px;
+  display: grid; place-items: center;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+  user-select: none;
+}
+.lb-btn:hover { background: rgba(255,255,255,.2); transform: translateY(-50%) scale(1.03); }
+.lb-prev { left: -56px; }      /* fora de l’escenari perquè no tapi la imatge */
+.lb-next { right: -56px; }
+
+.lb-close {
+  position: absolute;
+  top: -56px; right: 0;
+  width: 42px; height: 42px;
+  background: rgba(255,255,255,.14);
+  border: 1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  color: #fff; display: grid; place-items: center;
+  cursor: pointer;
+}
+.lb-close:hover { background: rgba(255,255,255,.2); }
+
+/* Responsiu */
+@media (max-width: 720px) {
+  .gallery img { height: 160px; }
+  .lb-prev { left: -8px; }
+  .lb-next { right: -8px; }
+  .lb-close { top: -48px; }
+}
+
+/* ------------------------------------------------------ */
+/* PRODUCTES - TARGETES AMB MINIATURES UNIFORMES          */
+/* ------------------------------------------------------ */
+
+/* Graella responsive de productes (pàgina #/productos) */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Targeta base (si ja tens .card, això l’enriqueix) */
+.products-grid .card {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.products-grid .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(0,0,0,.08);
+}
+
+/* Marc de la imatge amb proporció fixa (uniformitat) */
+.products-grid .card .thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;         /* Canvia a 1/1 o 16/9 segons preferència */
+  overflow: hidden;
+  background: var(--primary-soft);
+}
+
+/* Imatge sempre plena i centrada, sense deformar */
+.products-grid .card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;            /* Omple l’àrea sense deformar */
+  object-position: center;      /* Centrada (pots posar 'top' o 'bottom') */
+  display: block;
+  transition: transform .35s ease, filter .35s ease;
+}
+
+/* Micro-interacció sobre la miniatura */
+.products-grid .card:hover .thumb img {
+  transform: scale(1.04);
+  filter: saturate(1.05);
+}
+
+/* Contingut textual coherent */
+.products-grid .card h3 {
+  margin: .75rem 1rem .25rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+.products-grid .card .tag {
+  display: inline-block;
+  margin: 0 1rem 1rem;
+  padding: .2rem .6rem;
+  border-radius: 999px;
+  background: var(--primary);
+  color: #fff;
+  font-size: .8rem;
+}
+
+/* ------------------------------------------------------ */
+/* HOME – PRODUCTES DESTACATS AMB MIDA UNIFORME           */
+/* ------------------------------------------------------ */
+
+.home-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Targeta */
+.home-products-grid .card {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.home-products-grid .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0,0,0,.08);
+}
+
+/* Imatge amb mida controlada i proporcional */
+.home-products-grid .card .thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;             /* TOTES LES TARGETES MATEIXA PROPORCIÓ */
+  overflow: hidden;
+  background: var(--primary-soft);
+}
+
+/* Imatge responsive, centrada i sense deformar */
+.home-products-grid .card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;                /* OMPLIR DE MANERA ELEGANT */
+  object-position: center;          /* Pots canviar a top o bottom */
+  display: block;
+  transition: transform .35s ease, filter .35s ease;
+}
+
+/* Animació hover */
+.home-products-grid .card:hover .thumb img {
+  transform: scale(1.05);
+  filter: saturate(1.05);
+}
+
+/* Textos */
+.home-products-grid .card h3 {
+  margin: .75rem 1rem .25rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.home-products-grid .card .tag {
+  display: inline-block;
+  margin: 0 1rem 1rem;
+  padding: .2rem .6rem;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 999px;
+  font-size: .8rem;
+}
+
+/* ------------------------------------------------------ */
+/* HOME – PROJECTES DESTACATS AMB MIDA UNIFORME           */
+/* ------------------------------------------------------ */
+
+.home-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+/* Targeta */
+.home-projects-grid .card {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.home-projects-grid .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0,0,0,.08);
+}
+
+/* Imatge uniforme */
+.home-projects-grid .card .thumb {
+  width: 100%;
+  aspect-ratio: 4 / 3;             /* TOTES LES MINIATURES IGUALS */
+  overflow: hidden;
+  background: var(--primary-soft);
+}
+
+/* Imatge ajustada */
+.home-projects-grid .card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform .35s ease, filter .35s ease;
+}
+
+/* Hover amb classe */
+.home-projects-grid .card:hover .thumb img {
+  transform: scale(1.05);
+  filter: saturate(1.05);
+}
+
+/* Text */
+.home-projects-grid .card h3 {
+  margin: .75rem 1rem 1rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+/* Elimina scroll horitzontal a tota la web */
+html, body {
+  overflow-x: hidden;
+}
+
+  /* =============================================== */
+/* HERO MEDIA – FULL WIDTH REAL, SENSE DESBORDARE  */
+/* =============================================== */
+
+.hero-media {
+  width: 100vw;
+  max-width: 100vw;
+  height: 600px;             /* o la mida que vulguis */
+  overflow: hidden;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-bottom: 0;
+  margin-left: -50vw;        /* alineació estable */
+  margin-right: -50vw;
+}
+
+/* Imatge estable, cobrint i centrada */
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;         /* omple sense deformar */
+  object-position: center;   /* pots posar bottom si vols */
+  display: block;
+}
+
+/* =============================================== */
+/* HERO MEDIA – FULL WIDTH REAL i RESPONSIVE        */
+/* =============================================== */
+
+/* Desktop */
+.hero-media {
+  width: 100vw;
+  max-width: 100vw;
+  height: 600px;
+  overflow: hidden;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+.hero-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Tablets i mòbils grans (< 768px) */
+@media (max-width: 768px) {
+  .hero-media {
+    height: 350px;   /* ALÇADA MÒBIL */
+  }
+}
+
+/* Mòbils petits (< 480px) */
+@media (max-width: 480px) {
+  .hero-media {
+    height: 280px;   /* Opcional: millora proporció en pantalles petites */
+  }
+}
+
+/* ==============================
+   NAV RESPONSIVE + HAMBURGER
+   ============================== */
+
+/* Botó hamburger (només en pantalles petites) */
+.nav-toggle {
+  display: none;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  padding: .5rem;
+  margin-left: .5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  line-height: 0;
+}
+.nav-toggle:focus-visible { outline: 3px solid var(--accent); }
+
+/* Icona (3 barres) */
+.nav-toggle .bar {
+  width: 24px; height: 2px;
+  background: var(--fg);
+  display: block;
+  margin: 5px 0;
+  transition: transform .2s ease, opacity .2s ease, background .2s ease;
+}
+
+/* Contenidor del menú */
+.site-nav {
+  display: flex;
+  gap: 1rem;
+}
+
+/* Breakpoint mòbil */
+@media (max-width: 768px) {
+  /* Mostra el botó hamburger i oculta el menú per defecte */
+  .nav-toggle { display: inline-block; }
+
+  /* El nav passa a modal lateral o desplegable */
+  .site-nav {
+    position: absolute;
+    top: 100%;               /* just sota el header */
+    right: 0;
+    left: 0;
+    display: none;           /* ocult per defecte */
+    flex-direction: column;
+    background: #fff;
+    border-top: 1px solid var(--border);
+    box-shadow: 0 12px 32px rgba(0,0,0,.08);
+    padding: .5rem;
+    z-index: 999;
+  }
+  .site-nav a {
+    padding: .75rem 1rem;
+    margin: 0;              /* elimina margin-left del desktop */
+    display: block;
+    border-radius: 8px;
+  }
+  .site-nav a:hover {
+    background: var(--primary-soft);
+    text-decoration: none;
+  }
+
+  /* Estat obert (afegit via JS/atribut aria-expanded) */
+  .site-nav.is-open { display: flex; }
+
+  /* Canvi d’icona a “X” quan està obert */
+  .nav-toggle[aria-expanded="true"] .bar:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle[aria-expanded="true"] .bar:nth-child(2) { opacity: 0; }
+  .nav-toggle[aria-expanded="true"] .bar:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+}
+
+/* Subratllat verd de l’ítem actiu (segueix funcionant) */
+nav a {
+  position: relative;
+  padding-bottom: .35rem;
+  display: inline-block;
+}
+nav a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 5px;
+  background: var(--primary);
+  border-radius: 2px;
+}
+
+@media (max-width: 768px) {
+
+  /* Converteix el menú en un panell sobreposat complet */
+  .site-nav {
+    position: fixed;      /* abans era absolute */
+    top: 0;               /* enganxat a dalt */
+    left: 0;
+    right: 0;
+
+    height: 100vh;        /* ocupa tota l’alçada */
+    padding-top: 80px;    /* espai per deixar respirar el logo */
+    background: #fff;
+
+    display: none;        /* es mostra amb .is-open */
+    flex-direction: column;
+    gap: .25rem;
+    z-index: 9999;        /* per assegurar que està per sobre */
+    box-shadow: 0 8px 32px rgba(0,0,0,.15);
+  }
+
+  .site-nav.is-open {
+    display: flex;
+  }
+
+  /* Links del menú */
+  .site-nav a {
+    padding: 1rem;
+    font-size: 1.3rem;
+    text-align: center;
+    border-bottom: 1px solid var(--primary-soft);
+    margin: 0;
+  }
+
+  /* Botó hamburger sempre visible */
+  .nav-toggle {
+    display: inline-block;
+    z-index: 10000; /* per no quedar darrere del nav */
+    position: relative;
+  }
+}

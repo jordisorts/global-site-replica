@@ -1,0 +1,109 @@
+[
+  {
+    "id": "s171",
+    "slug": "s171",
+    "ref": "S171",
+    "name": {
+      "es": "Estación de Lavado",
+      "en": "Whashing Station",
+      "ca": "Estació de Rentat"
+    },
+    "tag": {
+      "es": "Otros",
+      "en": "Others",
+      "ca": "Altres"
+    },
+    "category": "Otros",
+    "cover": "./assets/img/productos/s171-06.jpg",
+    "gallery": [
+      "./assets/img/productos/s171-06.jpg",
+      "./assets/img/productos/s171-06.jpg"
+    ],
+    "desc": {
+      "es": "S171 es una estación de lavado para bicicletas. <br><br>La bicicleta a través de las barras superiores se sostiene cómodamente por la posición óptima de todas las partes de la misma, permitiendo el giro de las ruedas para su correcto lavado. Incorpora un boquilla que se puede graduar el flujo de agua y, está conectada a una manguera en espiral por su correcta aplicación (incorpora un sistema de bloqueo de la misma para evitar hurtos y malos usos). <br><br> Se suministra un enchufe rápido para su conexión a la red de agua (que también lleva un sistema de bloqueo, para que no se pueda desempalmar de la red).También lleva 2 cepillos para poder realizar un correcto lavado de las diferentes partes de la red bicicleta.",
+      "en": "Description of urban-ebike.",
+      "ca": "Descripció de urban-ebike."
+    },
+    "versions": [
+      {
+        "code": "S171",
+        "name": {
+          "es": "Estándar",
+          "en": "Standard",
+          "ca": "Estàndard"
+        }
+      }
+    ],
+    "advantages_i18n": [
+      "product.generic.adv1",
+      "product.generic.adv2"
+    ],
+    "features_i18n": [
+      "product.generic.feat1",
+      "product.generic.feat2"
+    ],
+    "datasheet": "./assets/docs/datasheet-example.pdf"
+  },
+  {
+    "id": "S096",
+    "slug": "S096",
+    "ref": "S096",
+    "name": {
+      "es": "Bike Tools",
+      "en": "Bike Tools",
+      "ca": "Bike Tools"
+    },
+    "tag": {
+      "es": "Bicicletas",
+      "en": "Bikes",
+      "ca": "Bicicletes"
+    },
+    "category": "Bicicletas",
+    "cover": "./assets/img/productos/S096-06.jpg",
+    "gallery": [
+      "./assets/img/productos/S096-01.jpg",
+      "./assets/img/productos/S096-02.jpg",
+      "./assets/img/productos/S096-03.jpg",
+      "./assets/img/productos/S096-04.jpg",
+      "./assets/img/productos/S096-05.jpg",
+      "./assets/img/productos/S096-06.jpg",
+      "./assets/img/productos/S096-07.jpg",
+      "./assets/img/productos/S096-08.jpg",
+      "./assets/img/productos/S096-09.jpg",
+      "./assets/img/productos/S096-10.jpg",
+      "./assets/img/productos/S096-11.jpg"
+    ],
+    "desc": {
+      "es": "S171 es una estación de lavado para bicicletas. <br><br>La bicicleta a través de las barras superiores se sostiene cómodamente por la posición óptima de todas las partes de la misma, permitiendo el giro de las ruedas para su correcto lavado. Incorpora un boquilla que se puede graduar el flujo de agua y, está conectada a una manguera en espiral por su correcta aplicación (incorpora un sistema de bloqueo de la misma para evitar hurtos y malos usos). <br><br> Se suministra un enchufe rápido para su conexión a la red de agua (que también lleva un sistema de bloqueo, para que no se pueda desempalmar de la red).También lleva 2 cepillos para poder realizar un correcto lavado de las diferentes partes de la red bicicleta.",
+      "en": "Description of urban-ebike.",
+      "ca": "Descripció de urban-ebike."
+    },
+    "versions": [
+      {
+        "code": "S096.00",
+        "name": {
+          "es": "Sin cierre",
+          "en": "Without lock",
+          "ca": "Sense tancament"
+        }
+      },
+      {
+        "code": "S096.01",
+        "name": {
+          "es": "Cierre con moneda",
+          "en": "Lock with coin",
+          "ca": "Tancament amb moneda"
+        }
+      }
+    ],
+    "advantages_i18n": [
+      "product.generic.adv1",
+      "product.generic.adv2"
+    ],
+    "features_i18n": [
+      "product.generic.feat1",
+      "product.generic.feat2"
+    ],
+    "datasheet": "./assets/docs/datasheet-example.pdf"
+  }
+]

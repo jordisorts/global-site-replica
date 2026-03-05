@@ -1,0 +1,47 @@
+{
+  "lang": "es",
+  "menu": {
+    "home": "Inicio",
+    "products": "Productos",
+    "projects": "Proyectos",
+    "dealers": "Distribuidores",
+    "contact": "Contacto"
+  },
+  "home": {
+    "hero": {
+      "headline": "Movilidad inteligente",
+      "subheadline": "Productos y proyectos para ciudades que se mueven"
+    }
+  },
+  "filters": {
+    "all": "Todos",
+    "bikes": "Bicicletas",
+    "scooters": "Patinetes",
+    "other": "Otros"
+  },
+  "footer": {
+    "newsletter": "Suscríbete a la newsletter",
+    "placeholderEmail": "Tu email",
+    "subscribe": "Suscribirme",
+    "legalNotice": "Aviso Legal",
+    "qualityPolicy": "Política de Calidad",
+    "about": "Sobre Nosotros",
+    "copyright": "© {{year}} SEMAB PROJECTS"
+  },
+  "product": {
+    "versions": "Versiones",
+    "benefits": "Ventajas",
+    "features": "Características",
+    "downloadDatasheet": "Descargar ficha técnica",
+    "generic": {
+      "adv1": "Eficiencia energética",
+      "adv2": "Bajo mantenimiento",
+      "feat1": "Chasis de aluminio",
+      "feat2": "Componentes modulares"
+    }
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "body": "SEMAB PROJECTS diseña soluciones de movilidad sostenible."
+  }
+}

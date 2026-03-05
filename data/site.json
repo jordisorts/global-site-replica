@@ -1,0 +1,49 @@
+{
+  "company": {
+    "name": "SEMAB PROJECTS, SL",
+    "phone": "+34 938 521 099",
+    "email": "info@semabprojects.com",
+    "address": "C/ Llevant, 17 | 08503 Sant Bartomeu del Grau (Barcelona)",
+    "website": "https://www.semabprojects.com"
+  },
+  "nav": [
+    "home",
+    "products",
+    "projects",
+    "dealers",
+    "contact"
+  ],
+  "home": {
+    "hero": {
+      "headline_i18n": "home.hero.headline",
+      "subheadline_i18n": "home.hero.subheadline",
+      "bgImage": "./assets/img/hero.jpg"
+    },
+    "featuredProducts": [
+      "s171",
+      "S096",
+      "s171",
+      "p-folding-lite"
+    ],
+    "latestProjects": [
+      "girona-ave",
+      "prg-girona-track",
+      "prg-osona-network",
+      "prg-barna-smart"
+    ]
+  },
+  "legalLinks": [
+    {
+      "label_i18n": "footer.legalNotice",
+      "href": "./legal/aviso-legal.html"
+    },
+    {
+      "label_i18n": "footer.qualityPolicy",
+      "href": "./legal/politica-calidad.html"
+    },
+    {
+      "label_i18n": "footer.about",
+      "href": "#/sobre"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "dist-barna-central",
+    "slug": "barcelona-central",
+    "logo": "./assets/img/distribuidores/barna-central.png",
+    "name": "Distribuciones Barna Central",
+    "address": "C/ Exemplar, 12 · 08001 Barcelona",
+    "city": "Barcelona",
+    "phone": "+34 93 000 00 00",
+    "email": "ventas@barnacentral.com",
+    "web": "https://barnacentral.com",
+    "location": {
+      "lat": 41.387,
+      "lng": 2.17
+    }
+  },
+  {
+    "id": "dist-girona-nord",
+    "slug": "girona-nord",
+    "logo": "./assets/img/distribuidores/girona-nord.png",
+    "name": "Girona Nord Mobility",
+    "address": "Av. Verd, 45 · 17003 Girona",
+    "city": "Girona",
+    "phone": "+34 972 000 000",
+    "email": "hola@gironanord.com",
+    "web": "https://gironanord.com",
+    "location": {
+      "lat": 41.979,
+      "lng": 2.821
+    }
+  }
+]

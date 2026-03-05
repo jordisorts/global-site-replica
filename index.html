@@ -1,26 +1,62 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- TODO: Set the document title to the name of your application -->
-    <title>Lovable App</title>
-    <meta name="description" content="Lovable Generated Project" />
-    <meta name="author" content="Lovable" />
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SEMAB PROJECTS</title>
+  <meta name="description" content="SEMAB PROJECTS · Movilidad inteligente" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/layout.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/theme.css" />
+</head>
+<body>
+  <!-- Topbar -->
+  <div id="topbar" class="topbar">
+    <div class="container topbar-inner">
+      <span id="topbar-tel"></span>
+      <span class="sep">·</span>
+      <a id="topbar-email" href="#" rel="nofollow"></a>
+      <div class="lang-switch" aria-label="Idioma">
+        <button data-lang="es" aria-pressed="true">ES</button>
+        <button data-lang="en">EN</button>
+        <button data-lang="ca">CA</button>
+      </div>
+    </div>
+  </div>
 
-    <!-- TODO: Update og:title to match your application name -->
-    <meta property="og:title" content="Lovable App" />
-    <meta property="og:description" content="Lovable Generated Project" />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  <!-- Header -->
+  <header id="site-header"></header>
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@Lovable" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
-  </head>
+  <!-- Hero (solo en Home) -->
+  <section id="hero"></section>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <!-- Main outlet -->
+  <main id="app" class="container" tabindex="-1"></main>
+
+  <!-- Footer -->
+  <footer id="site-footer"></footer>
+
+  <script type="module" src="./js/router.js"></script>
+  <script type="module" src="./js/i18n.js"></script>
+  <script type="module" src="./js/store.js"></script>
+  <script type="module" src="./js/ui.js"></script>
+  <script type="module" src="./js/filters.js"></script>
+  <script type="module" src="./js/map.js"></script>
+
+  <script type="module" src="./js/views/home.js"></script>
+  <script type="module" src="./js/views/productos.js"></script>
+  <script type="module" src="./js/views/producto.js"></script>
+  <script type="module" src="./js/views/proyectos.js"></script>
+  <script type="module" src="./js/views/proyecto.js"></script>
+  <script type="module" src="./js/views/distribuidores.js"></script>
+  <script type="module" src="./js/views/distribuidor.js"></script>
+  <script type="module" src="./js/views/contacto.js"></script>
+  <script type="module" src="./js/views/sobre.js"></script>
+
+  <script type="module" src="./js/components/header.js"></script>
+  <script type="module" src="./js/components/footer.js"></script>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
 </html>

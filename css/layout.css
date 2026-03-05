@@ -1,0 +1,6 @@
+/* layout-specific tweaks */
+@media (max-width:720px){
+  nav a{margin-left:.5rem}
+  .footer-links{flex-direction:column;align-items:flex-start}
+  .newsletter form{flex-direction:column;align-items:stretch}
+}
